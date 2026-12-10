@@ -1,6 +1,6 @@
 # Candidates and scoring
 
-Scored 0-20 against the judge brief (on-subject, laugh/impact, freshness, specificity, timing).
+Scored 0-20 against the judge brief (office-life subject, genuine laugh, originality, clarity, tightness).
 
 - [19/20] **(chosen)** I put 'per my last email' in my out-of-office reply, so even my absence now sounds passive-aggressive.
 - [18/20] My calendar invited me to a meeting titled 'Quick Sync' three years ago, and we are still in it.
